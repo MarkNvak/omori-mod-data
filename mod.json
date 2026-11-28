@@ -1,0 +1,146 @@
+{
+  "id": "omoricoopenhanced",
+  "name": "OMORI Coop Enhanced",
+  "description": "Local cooperative multiplayer mod for OMORI supporting up to 4 players.",
+  "version": "1.0.0",
+  "manifestVersion": 1,
+  "_flags": [
+    "do_olid"
+  ],
+  "image_deltas": [],
+  "files": {
+    "plugins": [
+      "plugins/OcRam_Local_Coop.js"
+    ],
+    "assets": [],
+    "files": [],
+    "maps": [],
+    "text": [],
+    "data": []
+  },
+  "$schema": "https://rph.space/oneloader.manifestv1.schema.json",
+  "plugin_parameters": {
+    "ocram_local_coop": [
+      {
+        "op": "add",
+        "path": "/Show player turns in battle",
+        "value": "true"
+      },
+      {
+        "op": "add",
+        "path": "/Confirm SRD Timed Attack",
+        "value": "true"
+      },
+      {
+        "op": "add",
+        "path": "/Player join button (gamepad)",
+        "value": "9"
+      },
+      {
+        "op": "add",
+        "path": "/Player drop button (gamepad)",
+        "value": "8"
+      },
+      {
+        "op": "add",
+        "path": "/Player drop confirm button (gamepad)",
+        "value": "0"
+      },
+      {
+        "op": "add",
+        "path": "/Show info text",
+        "value": "true"
+      },
+      {
+        "op": "add",
+        "path": "/Info text fade time",
+        "value": "120"
+      },
+      {
+        "op": "add",
+        "path": "/Keyboard2",
+        "value": "wasdtfghcv12"
+      },
+      {
+        "op": "add",
+        "path": "/Player in turn variable id",
+        "value": "0"
+      },
+      {
+        "op": "add",
+        "path": "/Max number of players",
+        "value": "4"
+      },
+      {
+        "op": "add",
+        "path": "/Block P2 join switch id",
+        "value": "0"
+      },
+      {
+        "op": "add",
+        "path": "/Block P3 join switch id",
+        "value": "0"
+      },
+      {
+        "op": "add",
+        "path": "/Block P4 join switch id",
+        "value": "0"
+      },
+      {
+        "op": "add",
+        "path": "/Player enter CE",
+        "value": "0"
+      },
+      {
+        "op": "add",
+        "path": "/Player leave CE",
+        "value": "0"
+      },
+      {
+        "op": "add",
+        "path": "/Actor toggling",
+        "value": "true"
+      },
+      {
+        "op": "add",
+        "path": "/Allow toggle for ALL",
+        "value": "false"
+      },
+      {
+        "op": "add",
+        "path": "/Previous actor key",
+        "value": "33"
+      },
+      {
+        "op": "add",
+        "path": "/Next actor key",
+        "value": "34"
+      },
+      {
+        "op": "add",
+        "path": "/Focus blink time",
+        "value": "374"
+      },
+      {
+        "op": "add",
+        "path": "/Focus blink opacity",
+        "value": "128"
+      },
+      {
+        "op": "add",
+        "path": "/Players collide",
+        "value": "false"
+      },
+      {
+        "op": "add",
+        "path": "/Map edge block",
+        "value": "true"
+      },
+      {
+        "op": "add",
+        "path": "/Debug mode",
+        "value": "false"
+      }
+    ]
+  }
+}
